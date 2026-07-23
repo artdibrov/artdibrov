@@ -1,16 +1,17 @@
-## Hi there 👋
+# Arthur 
 
-<!--
-**artdibrov/artdibrov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer focused on building fast, reliable, and practical tools.
 
-Here are some ideas to get you started:
+## Tech Stack
+- 🩵 Go
+- 🐍 Python
+- 🐧 Linux
+- 🔧 Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Automation
+- File Management
+- Backend Development
+- Open Source
+
+> Keep it simple. Keep it useful.
